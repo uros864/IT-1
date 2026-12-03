@@ -48,9 +48,11 @@ footer p{
 .produktListe{
     display: flex;
     flex-direction: row;
+    justify-self: center;
     justify-content: space-between;
-    width: 100%;
+    width: 85%;
     height: 300px;
+    margin-left: 7.5%;
     margin-top: 15px;
     margin-bottom: 15px ;
     overflow-x: scroll;
@@ -61,7 +63,7 @@ footer p{
 .produkt{
     padding: 8px;
     width: 250px;
-    height: 250px;
+    height: 240px;
     border: 1px solid rgba(99, 99, 99, 0.411);
     border-radius: 5%;
     flex-shrink: 0;
@@ -71,8 +73,8 @@ footer p{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 130px;
-    height: 100px;
+    width: 180px;
+    height: 150px;
 }
 .produkt_bilde img{
     display: flex;
@@ -127,12 +129,13 @@ h1{
     color: rgb(255, 255, 255);
     font-size: large;
     border: 0;
+    width: 200px;
+    height: 40px;
     padding: 0.5vw;
     border-radius: 5%;
-
 }
 .kjopKnapp:hover{
-    background-color: rgb(52, 99, 170);
+    filter: brightness(92%);
 }
 
 .popup {
@@ -154,6 +157,9 @@ h1{
     max-width: 90%;
 
     border-radius: 10px;
+}
+.produktTittel{
+    margin-left: 7.5%;
 }
 #kurvPopup{
     display: none;
